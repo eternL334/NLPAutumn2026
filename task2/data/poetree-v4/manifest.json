@@ -1,0 +1,103 @@
+{
+  "source_doi": "10.5281/zenodo.10907309",
+  "source_version": "0.0.2",
+  "archive_url": "https://zenodo.org/records/10907309/files/ru.zip?download=1",
+  "archive_md5": "b7964a83a441b7602ebd71210d5e1fec",
+  "language_license": "CC-BY-SA-4.0",
+  "splits": {
+    "form": {
+      "train": {
+        "poems": 32000,
+        "authors": 268,
+        "sha256": "0fd7f1fbf5e0f91a55cb1080a679bc8e2fab676cfa8b8eb69003bde13a5a0026",
+        "forms": {
+          "ямб/ABAB": 16243,
+          "ямб/AABB": 1021,
+          "ямб/ABBA": 3616,
+          "хорей/ABAB": 10103,
+          "хорей/AABB": 666,
+          "хорей/ABBA": 351
+        }
+      },
+      "validation": {
+        "poems": 128,
+        "authors": 21,
+        "sha256": "2d9c21e660422052ed02d11053d4abe42c738090750589eab231f38517b2e9bf",
+        "forms": {
+          "ямб/ABAB": 39,
+          "ямб/AABB": 17,
+          "ямб/ABBA": 27,
+          "хорей/ABAB": 24,
+          "хорей/AABB": 13,
+          "хорей/ABBA": 8
+        }
+      }
+    },
+    "topic": {
+      "train": {
+        "poems": 4800,
+        "authors": 217,
+        "sha256": "edf4c7a33ad92970b1e25ae3e4388fb9a9f76d3d7c2f2a77182061d334e65dd6",
+        "forms": {
+          "ямб/ABAB": 2821,
+          "ямб/AABB": 229,
+          "ямб/ABBA": 438,
+          "хорей/ABAB": 1067,
+          "хорей/AABB": 142,
+          "хорей/ABBA": 103
+        }
+      },
+      "validation": {
+        "poems": 128,
+        "authors": 21,
+        "sha256": "c5cb85b99fe151be6caae13e694016f6703739b244693d784ec9acdf1d1accbe",
+        "forms": {
+          "ямб/ABAB": 39,
+          "ямб/AABB": 17,
+          "ямб/ABBA": 27,
+          "хорей/ABAB": 24,
+          "хорей/AABB": 13,
+          "хорей/ABBA": 8
+        }
+      }
+    }
+  },
+  "qualification": {
+    "metre_score_min": 0.6,
+    "both_pairs_min": 0.5,
+    "accentuator_revision": "b78ae5ea1e62beaf138bed1865cd8c3b0b5ca855",
+    "deduplicate": {
+      "shingle_words": 4,
+      "jaccard": 0.6,
+      "containment": 0.8
+    },
+    "eligible_train": {
+      "ямб/ABAB": 27829,
+      "ямб/AABB": 1021,
+      "ямб/ABBA": 3616,
+      "хорей/ABAB": 10768,
+      "хорей/AABB": 666,
+      "хорей/ABBA": 351
+    },
+    "eligible_validation": {
+      "ямб/ABAB": 3609,
+      "ямб/AABB": 109,
+      "ямб/ABBA": 549,
+      "хорей/ABAB": 1173,
+      "хорей/AABB": 89,
+      "хорей/ABBA": 32
+    }
+  },
+  "topic_annotation_sha256": "e3d04d79d3043a6c35f437ead53946ac0c8f4830b4c00fbf7272b30f78da8d4c",
+  "topic_protocol_sha256": "15dd38bdd19a48676924b78976474d18cb772d20df7a610611a4709ad39933e0",
+  "grpo": {
+    "train_file": "../poetree-v3/grpo-train.jsonl",
+    "train_topics": 2000,
+    "legacy_topics": 256,
+    "extra_topics": 1744,
+    "inherited_extra_topics": 744,
+    "new_topics": 1000,
+    "new_families": 125,
+    "sha256": "9651f0e0eb052500878d6c248be5743a60a16a6ae9e1460359a8c2451ee0cd84"
+  }
+}

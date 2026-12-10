@@ -1,0 +1,98 @@
+{
+  "author_model": [
+    "Qwen/Qwen3.5-4B",
+    "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+  ],
+  "author_prompt": "Прочти русское четверостишие и передай его содержание в одной ясной литературной фразе по-русски, как тему для нового стихотворения. Пиши о том, что действительно происходит, используя простые слова. Учти сравнение или шутку, если она есть. Примеры хорошего ответа: «Пчела гибнет, оставив жало в ране обидчика»; «Рассудочные объяснения в любви, за которыми сердце молчит»; «Человек отдаёт родной стране семью, достаток и собственную свободу». Эти примеры показывают только форму фразы. По данному ниже четверостишию составь свою фразу, точно соответствующую именно ему. Примерно 6–16 слов. Не цитируй, не задавай вопрос, не начинай со слов «Как», «Почему», «Тема» или «Стихотворение». Выведи только фразу.",
+  "author_max_tokens": 40,
+  "author_decoding": "greedy",
+  "draft_protocol_sha256": "d430f53ad762a9b71d229ee0a27475f425fd38e17d235ebd4033619ef1a7456b",
+  "diagnostic_model_reviewer": {
+    "author_model": [
+      "Qwen/Qwen3.5-4B",
+      "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+    ],
+    "author_system": "Прочти русское четверостишие и передай его содержание в одной ясной литературной фразе по-русски, как тему для нового стихотворения. Пиши о том, что действительно происходит, используя простые слова. Учти сравнение или шутку, если она есть. Примеры хорошего ответа: «Пчела гибнет, оставив жало в ране обидчика»; «Рассудочные объяснения в любви, за которыми сердце молчит»; «Человек отдаёт родной стране семью, достаток и собственную свободу». Эти примеры показывают только форму фразы. По данному ниже четверостишию составь свою фразу, точно соответствующую именно ему. Примерно 6–16 слов. Не цитируй, не задавай вопрос, не начинай со слов «Как», «Почему», «Тема» или «Стихотворение». Выведи только фразу.",
+    "author_max_tokens": 40,
+    "reviewer_model": [
+      "Qwen/Qwen3-4B-Instruct-2507",
+      "cdbee75f17c01a7cc42f958dc650907174af0554"
+    ],
+    "reviewer_system": "Ты редактор учебного корпуса русской поэзии. Прочти четверостишие и точную тему, которую предложил другой редактор. Реши, можно ли обучать поэта по этой паре. Главный образ, событие или мысль темы должны подтверждаться строками, роли героев в теме — быть верны. Допустимо своими словами передать смысл, чувство или образ; не обязательно охватывать каждую строку. Неприемлемы выдуманные подробности, перепутанный смысл, машинная бессмыслица и фраза, непонятная без соседнего фрагмента. Ответь ровно одной цифрой: 1 — принять, 0 — отклонить.",
+    "review_options": [
+      "тема отклонена",
+      "смысл темы подтверждается четверостишием"
+    ],
+    "review_threshold": 0.65,
+    "decoding": "greedy",
+    "review": "softmax of first reply token restricted to verdicts 0,1",
+    "draft_protocol_sha256": "d430f53ad762a9b71d229ee0a27475f425fd38e17d235ebd4033619ef1a7456b",
+    "critique_system": "Ты строгий редактор. Сверь тему с четверостишием буквально и проверь её русский язык. Проверь особенно тщательно, кто что сделал, не приписаны ли герою чужие мысли и не добавлена ли отсутствующая в стихе причина. Если видишь выдуманный факт, смысловую подмену, пропуск центральной шутки или неестественную формулировку, назови эту конкретную ошибку. Если ошибок нет, скажи «Соответствует» и назови одну конкретную опору. Дай короткое независимое заключение по-русски — одно предложение, до 20 слов.",
+    "critique_max_tokens": 65,
+    "decision_instruction": " Используй заключение редактора; его конкретное возражение — основание отклонить.",
+    "sha256": "88e1a66117e1924b992f1072c9d30e657e6b212b4de69aca83e98cb7ae6dc2f3"
+  },
+  "final_selection": "Each released theme was individually verified by an independent Codex subagent, including exact reused v3 pairs. Automatic classifier scores were experimentally evaluated; they do not qualify a pair for publication.",
+  "quality_audits": {
+    "corpus": {
+      "checked": 48,
+      "accepted": 38
+    },
+    "relations": {
+      "checked": 40,
+      "accepted": 25
+    },
+    "relations0": {
+      "checked": 48,
+      "accepted": 30
+    },
+    "relations1": {
+      "checked": 47,
+      "accepted": 21
+    },
+    "relations2": {
+      "checked": 47,
+      "accepted": 30
+    },
+    "replacements": {
+      "checked": 6,
+      "accepted": 3
+    },
+    "stages": {
+      "checked": 72,
+      "accepted": 61
+    }
+  },
+  "method_note": "Quality audits concern semantic topic annotations before final selection. Individual failures were removed and replaced. Targeted relations audits oversample more difficult cases and are not estimates of total dataset precision.",
+  "files": {
+    "train.jsonl": "edf4c7a33ad92970b1e25ae3e4388fb9a9f76d3d7c2f2a77182061d334e65dd6",
+    "validation.jsonl": "c5cb85b99fe151be6caae13e694016f6703739b244693d784ec9acdf1d1accbe",
+    "annotations.jsonl": "e3d04d79d3043a6c35f437ead53946ac0c8f4830b4c00fbf7272b30f78da8d4c",
+    "annotation-audit.jsonl": "2fbe39e01645b6fdd443a50fdb8417708c00ca0f485cd40b36a2bc4fbdfef696"
+  },
+  "counts": {
+    "validation": 128,
+    "train": 4800
+  },
+  "inherited_exact_quatrains": 360,
+  "direct_independent_reviews": 809,
+  "direct_reviews_of_local_drafts": 3759,
+  "form_counts": {
+    "validation": {
+      "хорей AABB": 13,
+      "хорей ABBA": 8,
+      "хорей ABAB": 24,
+      "ямб ABAB": 39,
+      "ямб ABBA": 27,
+      "ямб AABB": 17
+    },
+    "train": {
+      "ямб ABAB": 2821,
+      "хорей AABB": 142,
+      "ямб ABBA": 438,
+      "хорей ABBA": 103,
+      "хорей ABAB": 1067,
+      "ямб AABB": 229
+    }
+  }
+}

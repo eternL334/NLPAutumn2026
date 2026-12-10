@@ -1,0 +1,59 @@
+{
+  "source_doi": "10.5281/zenodo.10907309",
+  "source_version": "0.0.2",
+  "archive_url": "https://zenodo.org/records/10907309/files/ru.zip?download=1",
+  "archive_md5": "b7964a83a441b7602ebd71210d5e1fec",
+  "language_license": "CC-BY-SA-4.0",
+  "tokenizer": [
+    "Qwen/Qwen3.5-4B",
+    "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a"
+  ],
+  "response_limit_with_eos": 320,
+  "editorially_accepted": 3092,
+  "direct_pairs_before_quota": {
+    "train": 2550,
+    "validation": 197
+  },
+  "reviewed_poems": 3689,
+  "selected_poems": 2528,
+  "annotations_sha256": "54e19e993d8cff86bab923a1d7d09d52937bcf53052b411fb33e7f9274ae9e74",
+  "splits": {
+    "train": {
+      "poems": 2400,
+      "authors": 188,
+      "lengths_lines": {
+        "4": 638,
+        "8": 623,
+        "12": 1139
+      },
+      "sha256": "68b273b66be2db6dac5b4fa6c0c9c8dc36651507f026bf861148bf7acd62e19b"
+    },
+    "validation": {
+      "poems": 128,
+      "authors": 24,
+      "lengths_lines": {
+        "4": 36,
+        "8": 35,
+        "12": 57
+      },
+      "sha256": "83cad1de8e1d627b0051d51e923d40c2773cbe35000a91b6de6cbf60d0affabf"
+    }
+  },
+  "parent_manifest_sha256": "dfc184a103383bded88e2f0c20f1d1b1cb6c9868be32146ca2656b9119381ecc",
+  "parent_train_poems": 1199,
+  "parent_train_replaced_for_holdout": [
+    "pt-1e33245ac6f2"
+  ],
+  "parent_reserve_added": 260,
+  "newly_annotated_train_poems": 941,
+  "grpo": {
+    "train_file": "grpo-train.jsonl",
+    "train_topics": 2000,
+    "legacy_topics": 256,
+    "extra_topics": 1744,
+    "inherited_extra_topics": 744,
+    "new_topics": 1000,
+    "new_families": 125,
+    "sha256": "9651f0e0eb052500878d6c248be5743a60a16a6ae9e1460359a8c2451ee0cd84"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "generator": "Qwen/Qwen3.5-4B",
+  "system_prompt_file": "qwen35-poetree-v4-prompt.txt",
+  "reward_version": "v4",
+  "corpus": "poetree-v4",
+  "max_steps": 1000,
+  "save_steps": 200,
+  "validation_topics": 32,
+  "seed": 42,
+  "sft": {
+    "max_steps": 600,
+    "save_steps": 100,
+    "warmup_steps": 30,
+    "micro_batch": 4,
+    "gradient_accumulation": 4,
+    "epochs": 2,
+    "lr": 1e-05
+  },
+  "grpo": {
+    "micro_batch": 4,
+    "gradient_accumulation": 4
+  },
+  "evaluation": {
+    "split": "test",
+    "seeds": [
+      42,
+      73
+    ]
+  },
+  "target_forms": true,
+  "sft_form": {
+    "max_steps": 2000,
+    "save_steps": 200,
+    "warmup_steps": 100,
+    "micro_batch": 4,
+    "gradient_accumulation": 4,
+    "epochs": 1,
+    "lr": 2e-05
+  }
+}

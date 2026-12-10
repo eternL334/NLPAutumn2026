@@ -1,0 +1,9 @@
+.venv/
+artifacts/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.eval.lock
+/results/*
+!/results/submission-v4/
+!/results/controls-v4.json

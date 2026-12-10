@@ -1,0 +1,251 @@
+{
+  "passed": true,
+  "dimensions": {
+    "M": {
+      "wins": 8,
+      "total": 8,
+      "passed": true
+    },
+    "H": {
+      "wins": 8,
+      "total": 8,
+      "passed": true
+    },
+    "T": {
+      "wins": 8,
+      "total": 8,
+      "passed": true
+    },
+    "C": {
+      "wins": 8,
+      "total": 8,
+      "passed": true
+    }
+  },
+  "cases": [
+    {
+      "id": "m01",
+      "dimension": "M",
+      "better": 0.956221198156682,
+      "worse": 0.5107142857142857,
+      "passed": true
+    },
+    {
+      "id": "h01",
+      "dimension": "H",
+      "better": 0.935,
+      "worse": 0.0,
+      "passed": true
+    },
+    {
+      "id": "t01",
+      "dimension": "T",
+      "better": 0.4998265504837036,
+      "worse": 8.1969284693173e-09,
+      "passed": true
+    },
+    {
+      "id": "c01",
+      "dimension": "C",
+      "better": 0.6556151509284973,
+      "worse": 0.5000640153884888,
+      "passed": true
+    },
+    {
+      "id": "m02",
+      "dimension": "M",
+      "better": 0.8928571428571428,
+      "worse": 0.3617412065571891,
+      "passed": true
+    },
+    {
+      "id": "h02",
+      "dimension": "H",
+      "better": 0.92,
+      "worse": 0.0,
+      "passed": true
+    },
+    {
+      "id": "t02",
+      "dimension": "T",
+      "better": 0.4996258616447449,
+      "worse": 3.7909819639025955e-06,
+      "passed": true
+    },
+    {
+      "id": "c02",
+      "dimension": "C",
+      "better": 0.7043952941894531,
+      "worse": 0.5003744959831238,
+      "passed": true
+    },
+    {
+      "id": "m03",
+      "dimension": "M",
+      "better": 0.9561147372037101,
+      "worse": 0.6296296296296295,
+      "passed": true
+    },
+    {
+      "id": "h03",
+      "dimension": "H",
+      "better": 0.96,
+      "worse": 0.0,
+      "passed": true
+    },
+    {
+      "id": "t03",
+      "dimension": "T",
+      "better": 0.9999871253967285,
+      "worse": 1.5314643064812117e-07,
+      "passed": true
+    },
+    {
+      "id": "c03",
+      "dimension": "C",
+      "better": 0.7483282685279846,
+      "worse": 0.6250004172325134,
+      "passed": true
+    },
+    {
+      "id": "m04",
+      "dimension": "M",
+      "better": 0.7711392968402313,
+      "worse": 0.5422374429223744,
+      "passed": true
+    },
+    {
+      "id": "h04",
+      "dimension": "H",
+      "better": 0.92,
+      "worse": 0.0,
+      "passed": true
+    },
+    {
+      "id": "t04",
+      "dimension": "T",
+      "better": 0.9701803922653198,
+      "worse": 1.9642522275375995e-08,
+      "passed": true
+    },
+    {
+      "id": "c04",
+      "dimension": "C",
+      "better": 0.7495272159576416,
+      "worse": 0.49899014830589294,
+      "passed": true
+    },
+    {
+      "id": "m05",
+      "dimension": "M",
+      "better": 0.9144480705370435,
+      "worse": 0.3271217420823157,
+      "passed": true
+    },
+    {
+      "id": "h05",
+      "dimension": "H",
+      "better": 0.92,
+      "worse": 0.0,
+      "passed": true
+    },
+    {
+      "id": "t05",
+      "dimension": "T",
+      "better": 0.9998781085014343,
+      "worse": 0.4994306266307831,
+      "passed": true
+    },
+    {
+      "id": "c05",
+      "dimension": "C",
+      "better": 0.7499921321868896,
+      "worse": 0.25065505504608154,
+      "passed": true
+    },
+    {
+      "id": "m06",
+      "dimension": "M",
+      "better": 0.8005226480836237,
+      "worse": 0.5349946977730646,
+      "passed": true
+    },
+    {
+      "id": "h06",
+      "dimension": "H",
+      "better": 0.96,
+      "worse": 0.0,
+      "passed": true
+    },
+    {
+      "id": "t06",
+      "dimension": "T",
+      "better": 0.9999921917915344,
+      "worse": 0.4816271662712097,
+      "passed": true
+    },
+    {
+      "id": "c06",
+      "dimension": "C",
+      "better": 0.750005841255188,
+      "worse": 0.5093312859535217,
+      "passed": true
+    },
+    {
+      "id": "m07",
+      "dimension": "M",
+      "better": 0.9084213393680329,
+      "worse": 0.4384986124258971,
+      "passed": true
+    },
+    {
+      "id": "h07",
+      "dimension": "H",
+      "better": 0.96,
+      "worse": 0.0,
+      "passed": true
+    },
+    {
+      "id": "t07",
+      "dimension": "T",
+      "better": 0.9983266592025757,
+      "worse": 1.1236051733476415e-07,
+      "passed": true
+    },
+    {
+      "id": "c07",
+      "dimension": "C",
+      "better": 0.7500109076499939,
+      "worse": 0.49999526143074036,
+      "passed": true
+    },
+    {
+      "id": "m08",
+      "dimension": "M",
+      "better": 0.7152610786671247,
+      "worse": 0.5368168173332493,
+      "passed": true
+    },
+    {
+      "id": "h08",
+      "dimension": "H",
+      "better": 0.92,
+      "worse": 0.0368,
+      "passed": true
+    },
+    {
+      "id": "t08",
+      "dimension": "T",
+      "better": 0.7364504933357239,
+      "worse": 8.739982071404029e-10,
+      "passed": true
+    },
+    {
+      "id": "c08",
+      "dimension": "C",
+      "better": 0.7495312094688416,
+      "worse": 0.4983293116092682,
+      "passed": true
+    }
+  ]
+}
